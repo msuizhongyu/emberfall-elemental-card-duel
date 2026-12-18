@@ -1,3 +1,5 @@
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000) [![rank](https://make.fun/badge/best-card-game-20261218-0000/msuizhongyu/emberfall-elemental-card-duel/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard) [![reward](https://make.fun/badge/best-card-game-20261218-0000/msuizhongyu/emberfall-elemental-card-duel/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
 # EMBERFALL — Elemental Card Duel
 
 A complete, original card game in a single offline HTML file. No server,
